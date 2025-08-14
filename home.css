@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f8fb;
+  text-align: center;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#geo-box {
+  background-color: white;
+  width: 260px;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+input[type="button"] {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 25px;
+  margin: 15px 0 20px 0;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+input[type="button"]:hover {
+  background-color: #0056b3;
+}
+
+#lat-text, #long-text {
+  font-size: 16px;
+  color: #444;
+  margin: 6px 0;
+  text-align: left;
+}
